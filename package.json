@@ -1,0 +1,17 @@
+{
+  "name": "easy-made-for-you",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "spicetify-creator",
+    "build-local": "spicetify-creator --out=dist --minify",
+    "postbuild-local": "node -e \"const fs=require('fs'),path=require('path'),os=require('os');const dest=path.join(process.env.APPDATA||path.join(os.homedir(),'.config'),'spicetify','Extensions','easy-made-for-you.js');fs.copyFileSync('dist/easy-made-for-you.js',dest);console.log('Installed to:',dest);\"",
+    "watch": "spicetify-creator --watch"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "spicetify-creator": "^1.0.17"
+  }
+}

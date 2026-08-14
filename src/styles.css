@@ -1,0 +1,36 @@
+/* Made For You Topbar Button Styles */
+.made-for-you-btn {
+  background-color: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.made-for-you-btn:hover {
+  opacity: 1 !important;
+  transform: scale(1.06);
+}
+
+.made-for-you-btn:active {
+  transform: scale(0.95);
+}
+
+/* Active state when on the Made For You page */
+.made-for-you-btn.is-active {
+  opacity: 1 !important;
+  color: var(--spice-text, #ffffff) !important;
+}
+
+.made-for-you-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.made-for-you-btn:hover svg {
+  transform: rotate(6deg);
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Made For You",
+    "description": "Adds a topbar button to the left of Marketplace to quickly access Spotify's 'Made For You' section or toggle back to Home.",
+    "preview": "preview.png",
+    "main": "dist/easy-made-for-you.js",
+    "readme": "README.md",
+    "tags": ["navigation", "shortcut", "topbar", "made-for-you"]
+  }
+]
